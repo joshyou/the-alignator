@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THE ALIGNATOR</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📎</text></svg>">
+<style>
+  html,body{margin:0;padding:0;background:#101216;color:#8d95a3;font-family:"Courier New",monospace}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:12px;padding:20px 12px 30px}
+  canvas{width:min(96vw,960px);image-rendering:pixelated;image-rendering:crisp-edges;background:#000;box-shadow:0 0 0 1px #000,0 16px 48px rgba(0,0,0,.55)}
+  .sub{font-size:12px;letter-spacing:.4px;color:#6d7480;text-align:center;line-height:1.8}
+  .sub b{color:#b3bac6;font-weight:700}
+  a{color:#8fa5c9}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <canvas id="game" width="480" height="394"></canvas>
+  <div class="sub">
+    <b>SPACE</b> hold = scale compute &nbsp;·&nbsp; release = play it safe &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute &nbsp;·&nbsp; <b>R</b> restart<br>
+    an unofficial parody homage to the WSJ's <a href="https://graphics.wsj.com/thefederator/">The Federator</a> · not affiliated with the Fed, the WSJ, or (probably) Anthropic
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
